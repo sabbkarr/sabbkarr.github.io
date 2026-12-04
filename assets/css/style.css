@@ -100,9 +100,9 @@ blockquote { margin: 0 0 var(--s5); padding-left: var(--s4); border-left: 2px so
 .side-name { font-family: var(--font-serif); font-size: 30px; line-height: 1.05; letter-spacing: -0.01em; display: block; }
 .side-role { display: block; margin-top: var(--s3); font-family: var(--font-mono); font-size: var(--fs-label); line-height: 1.5; color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em; }
 .side-id:hover .side-name { color: var(--accent); }
-.side-photo { display: block; width: 160px; height: auto; aspect-ratio: 4 / 5; object-fit: cover; margin-top: var(--s4); border-radius: 4px; background: var(--panel); border: 1px solid var(--rule); }
-@media (min-width: 900px) and (max-height: 900px) { .side-photo { width: 128px; } }
-@media (min-width: 900px) and (max-height: 800px) { .side-photo { width: 96px; margin-top: var(--s3); } }
+.side-photo { display: block; width: 160px; height: 160px; object-fit: cover; border-radius: 50%; background: var(--panel); border: 1px solid var(--rule); }
+@media (min-width: 900px) and (max-height: 850px) { .side-photo { width: 128px; height: 128px; } }
+@media (min-width: 900px) and (max-height: 800px) { .side-photo { width: 100px; height: 100px; } }
 
 .side-nav ul { list-style: none; display: flex; flex-direction: column; }
 .side-nav li { margin: 0; }

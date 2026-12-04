@@ -1,1 +1,1 @@
-Images used by the pages. `headshot.jpg` is the portrait shown under the name in the sidebar (4:5, strip EXIF/GPS metadata before replacing). Always give images descriptive alt text.
+Images used by the pages. `headshot.jpg` is the square portrait shown as a circle above the name in the sidebar (strip EXIF/GPS metadata before replacing). Always give images descriptive alt text.
