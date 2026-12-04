@@ -2,7 +2,7 @@
    Site stylesheet
    ---------------------------------------------------------------------
    Sidebar layout · Instrument Serif headings · IBM Plex Sans text ·
-   IBM Plex Mono for dates, venues and labels · warm paper + navy accent.
+   IBM Plex Mono for dates, venues and labels · warm paper + royal-blue accent.
 
    Every color, font and spacing value is a variable in :root.
    Re-theme by editing :root (light) and the two dark blocks only.
@@ -47,21 +47,21 @@
   --muted: #5d6166;
   --faint: #8b8e92;
   --rule: #e2dfd6;
-  --accent: #617891;        /* slate blue; the favicon navy is #293454 */
-  --accent-soft: #e9eef3;
+  --accent: #2d58be;        /* royal blue, same as the favicon */
+  --accent-soft: #e8ebf1;
   color-scheme: light;
 }
 
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     --bg: #121416; --panel: #181b1e; --text: #e7e5df; --muted: #a2a5a8; --faint: #73777b;
-    --rule: #2a2d31; --accent: #98abe1; --accent-soft: #293454;
+    --rule: #2a2d31; --accent: #759af0; --accent-soft: #192c57;
     color-scheme: dark;
   }
 }
 :root[data-theme="dark"] {
   --bg: #121416; --panel: #181b1e; --text: #e7e5df; --muted: #a2a5a8; --faint: #73777b;
-  --rule: #2a2d31; --accent: #98abe1; --accent-soft: #293454;
+  --rule: #2a2d31; --accent: #759af0; --accent-soft: #192c57;
   color-scheme: dark;
 }
 
