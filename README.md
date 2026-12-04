@@ -23,7 +23,7 @@ Live at **https://sabbkarr.github.io**
 │   ├── css/style.css       All styling; colors, fonts, spacing are CSS variables at the top
 │   ├── js/site.js          Theme toggle, email, and renderers for every data-driven list
 │   ├── fonts/              Instrument Serif + IBM Plex Sans/Mono (self-hosted, SIL OFL)
-│   ├── img/                favicon.svg, headshot (optional)
+│   ├── img/                favicon.svg, headshot.jpg
 │   └── cv/                 put cv.pdf here
 ├── data/
 │   ├── site.json           Global placeholders (name, links, email) → tools/fill_placeholders.py
@@ -73,7 +73,7 @@ This replaces those placeholders in every page header, footer and link.
 **2. Prose pages.** Edit the HTML directly; each editable block has an `<!-- EDIT: ... -->` comment.
 - `index.html`: the opening statement, intro paragraphs and guiding question (the numbered research directions and the Interests line come from `data/research.json`)
 - `research.html`: the overview sentence (the directions themselves are in `data/research.json`: `summary` is the one line shown on the home page)
-- `bio.html`: the large statement sentence, bio paragraphs, education, experience, service. To add a photo, save it as `assets/img/headshot.jpg`, uncomment the `<img>` line and write real alt text.
+- `bio.html`: bio paragraphs, education, experience, awards, talks. The portrait under your name in the sidebar of every page is `assets/img/headshot.jpg` (480×600, metadata stripped). To change it, replace that file; keep a 4:5 crop and strip EXIF/GPS data before publishing.
 - `contact.html`: contact note and location
 
 **3. Lists.** Edit the JSON files in `data/`. Each has a `_comment` describing its fields. Entries are sorted automatically, so add new items anywhere. Links left empty or as `[[...]]` are hidden. JSON is strict: use double quotes and no trailing commas. `python3 -m json.tool data/news.json` will tell you if a file is broken.
