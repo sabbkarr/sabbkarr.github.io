@@ -2,7 +2,7 @@
 
 Personal academic site. Plain HTML, one stylesheet, one small script. No framework and no build step; GitHub Pages serves the files as they are.
 
-Design: sidebar layout, Instrument Serif headings with IBM Plex Sans and Plex Mono, warm paper background with a navy accent (#293454, matching the favicon; dark mode uses a lighter tint of it for text), light/dark toggle.
+Design: sidebar layout, Instrument Serif headings with IBM Plex Sans and Plex Mono, warm paper background with a slate-blue accent (#617891; dark mode uses a lighter tint, #98abe1, for text and the favicon navy #293454 for tag fills), light/dark toggle.
 
 Live at **https://sabbkarr.github.io**
 

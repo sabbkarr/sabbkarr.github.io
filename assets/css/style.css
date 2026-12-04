@@ -47,8 +47,8 @@
   --muted: #5d6166;
   --faint: #8b8e92;
   --rule: #e2dfd6;
-  --accent: #293454;        /* brand navy, same as the favicon */
-  --accent-soft: #e6e9f2;
+  --accent: #617891;        /* slate blue; the favicon navy is #293454 */
+  --accent-soft: #e9eef3;
   color-scheme: light;
 }
 
