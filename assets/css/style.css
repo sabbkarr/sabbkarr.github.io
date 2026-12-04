@@ -2,7 +2,7 @@
    Site stylesheet
    ---------------------------------------------------------------------
    Sidebar layout · Instrument Serif headings · IBM Plex Sans text ·
-   IBM Plex Mono for dates, venues and labels · warm paper + teal accent.
+   IBM Plex Mono for dates, venues and labels · warm paper + navy accent.
 
    Every color, font and spacing value is a variable in :root.
    Re-theme by editing :root (light) and the two dark blocks only.
@@ -47,21 +47,21 @@
   --muted: #5d6166;
   --faint: #8b8e92;
   --rule: #e2dfd6;
-  --accent: #0e6b60;
-  --accent-soft: #e1efeb;
+  --accent: #293454;        /* brand navy, same as the favicon */
+  --accent-soft: #e6e9f2;
   color-scheme: light;
 }
 
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     --bg: #121416; --panel: #181b1e; --text: #e7e5df; --muted: #a2a5a8; --faint: #73777b;
-    --rule: #2a2d31; --accent: #5ec4b5; --accent-soft: #17302c;
+    --rule: #2a2d31; --accent: #98abe1; --accent-soft: #293454;
     color-scheme: dark;
   }
 }
 :root[data-theme="dark"] {
   --bg: #121416; --panel: #181b1e; --text: #e7e5df; --muted: #a2a5a8; --faint: #73777b;
-  --rule: #2a2d31; --accent: #5ec4b5; --accent-soft: #17302c;
+  --rule: #2a2d31; --accent: #98abe1; --accent-soft: #293454;
   color-scheme: dark;
 }
 

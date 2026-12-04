@@ -2,7 +2,7 @@
 
 Personal academic site. Plain HTML, one stylesheet, one small script. No framework and no build step; GitHub Pages serves the files as they are.
 
-Design: sidebar layout, Instrument Serif headings with IBM Plex Sans and Plex Mono, warm paper background with a teal accent, light/dark toggle.
+Design: sidebar layout, Instrument Serif headings with IBM Plex Sans and Plex Mono, warm paper background with a navy accent (#293454, matching the favicon; dark mode uses a lighter tint of it for text), light/dark toggle.
 
 Live at **https://sabbkarr.github.io**
 
@@ -23,7 +23,7 @@ Live at **https://sabbkarr.github.io**
 │   ├── css/style.css       All styling; colors, fonts, spacing are CSS variables at the top
 │   ├── js/site.js          Theme toggle, email, and renderers for every data-driven list
 │   ├── fonts/              Instrument Serif + IBM Plex Sans/Mono (self-hosted, SIL OFL)
-│   ├── img/                favicon.svg, headshot.jpg
+│   ├── img/                favicon (ico, 32, 192, apple-touch), headshot.jpg
 │   └── cv/                 put cv.pdf here
 ├── data/
 │   ├── site.json           Global placeholders (name, links, email) → tools/fill_placeholders.py
