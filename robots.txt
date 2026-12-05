@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /blog/posts/_template.html
+
+Sitemap: https://sabbkarr.github.io/sitemap.xml

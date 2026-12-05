@@ -149,3 +149,16 @@ All internal links are relative, so the same files also work from a subpath (e.g
 - Text contrast meets WCAG AA in both light and dark modes.
 - No analytics, trackers or cookies. The only stored value is the light/dark choice (localStorage).
 - Your email address never appears whole in the HTML; it's assembled by JavaScript when the page loads.
+
+## Getting found in search
+
+The site already carries what search engines need: a descriptive `<title>` and description on every page, a canonical link, Open Graph tags, `robots.txt`, `sitemap.xml`, and schema.org `Person` data on the home page that links your name to your Scholar, GitHub and LinkedIn profiles. Pages are public and not blocked.
+
+What no file can do is make Google crawl you on a schedule you choose. Do these once:
+
+1. **Google Search Console** (search.google.com/search-console): add the property `https://sabbkarr.github.io/` as a URL prefix. Choose the HTML tag method, paste the `<meta name="google-site-verification" ...>` tag into the `<head>` of `index.html`, push, then click Verify.
+2. Submit `https://sabbkarr.github.io/sitemap.xml` under Sitemaps, then use URL Inspection on the home page and click Request indexing.
+3. Optionally do the same in Bing Webmaster Tools, which also feeds DuckDuckGo and others.
+4. Link to the site from places search engines already trust: the website field on your Google Scholar, GitHub and LinkedIn profiles, your department page, and your CV. These links matter most for ranking on your name.
+
+After publishing a blog post, run `python3 tools/make_sitemap.py` and commit `sitemap.xml`.

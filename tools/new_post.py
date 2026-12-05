@@ -34,6 +34,7 @@ Write your post here in Markdown. Set draft: false when it's ready.
 """, encoding="utf-8")
 template = (root / "blog/posts/_template.html").read_text(encoding="utf-8")
 page.write_text(template.replace('data-slug="_template"', f'data-slug="{slug}"')
+                        .replace("posts/_template.html", f"posts/{slug}.html")
                         .replace("_template.md", f"{slug}.md")
                         .replace("../content/_template", f"../content/{slug}"), encoding="utf-8")
 idx_path = root / "blog/index.json"
